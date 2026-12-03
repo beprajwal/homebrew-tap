@@ -1,8 +1,27 @@
 # homebrew-tap
 
-Homebrew tap for [editz](https://github.com/beprajwal/editz). The editz source repository is private; its release
+Homebrew tap for [editz](https://github.com/beprajwal/editz) and [Lore](https://github.com/beprajwal/lore). The editz source repository is private; its release
 files (standalone binaries, `install.sh`) are published here by the editz release workflow. Everything in this repo
 is generated.
+
+## Lore
+
+Lore is a local source-backed knowledge and decision history CLI. Its portable cask supports macOS and Linux on Intel and ARM:
+
+```sh
+brew install --cask beprajwal/tap/lore
+lore --version
+```
+
+Or install its checksum-verified release binary without Homebrew:
+
+```sh
+curl -fsSL https://raw.githubusercontent.com/beprajwal/lore/main/scripts/install.sh | sh
+```
+
+Lore release archives and SHA256 checksums are published in [beprajwal/lore releases](https://github.com/beprajwal/lore/releases). See its [release process](https://github.com/beprajwal/lore/blob/main/docs/releases.md) for build and tap automation details.
+
+## editz
 
 ```bash
 brew install beprajwal/tap/editz
