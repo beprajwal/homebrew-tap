@@ -1,0 +1,40 @@
+name: Update Lore
+on:
+  schedule:
+    - cron: '23 * * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['scripts/update-lore*', '.github/workflows/update-lore.yml']
+permissions:
+  contents: read
+concurrency:
+  group: update-lore
+  cancel-in-progress: false
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-go@v7
+        with:
+          go-version: '1.27.4'
+          cache: false
+      - name: Test complete-release validation
+        run: go test scripts/update-lore.go scripts/update-lore_test.go
+      - name: Update from the latest complete stable release
+        run: go run scripts/update-lore.go
+      - name: Check cask syntax
+        run: ruby -c Casks/lore.rb
+      - name: Commit cask when changed
+        shell: bash
+        run: |
+          set -euo pipefail
+          if git diff --quiet -- Casks/lore.rb; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add Casks/lore.rb
+          git commit -m 'chore: update Lore cask from published release'
+          git push origin HEAD:main
