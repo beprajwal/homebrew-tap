@@ -1,26 +1,26 @@
 # Generated from a complete published Lore release.
 cask "lore" do
-  version "0.5.0"
+  version "0.5.1"
 
   on_macos do
     on_arm do
-      sha256 "6e7d9b041d7bfb391cf911b10d5d4077f3ad8684089f127af626e0c1590113b3"
-      url "https://github.com/beprajwal/lore/releases/download/v0.5.0/lore_#{version}_darwin_arm64.tar.gz"
+      sha256 "c832c9127e8e0bdc0820abf966e536d8a9dc6a8b07005fc1dd647a86f574cd76"
+      url "https://github.com/beprajwal/lore/releases/download/v0.5.1/lore_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "a0166161cd9cc0aa5ec8f614a15b38bf134e4d9aa3955ae85a780b79d3254be2"
-      url "https://github.com/beprajwal/lore/releases/download/v0.5.0/lore_#{version}_darwin_amd64.tar.gz"
+      sha256 "5858cf975f5ed23dd5e37a08a74d1635ea2a6df951976ae2020e67dbed265976"
+      url "https://github.com/beprajwal/lore/releases/download/v0.5.1/lore_#{version}_darwin_amd64.tar.gz"
     end
   end
 
   on_linux do
     on_arm do
-      sha256 "ea92068c901c8482ee8ed19f2ce3b59aa438f6a9a4f9753ab3fdf278f9ac6071"
-      url "https://github.com/beprajwal/lore/releases/download/v0.5.0/lore_#{version}_linux_arm64.tar.gz"
+      sha256 "c7d7f18706870eeca48ac6a53ac257096ee0c630111ae161f34dff22dd91cbe1"
+      url "https://github.com/beprajwal/lore/releases/download/v0.5.1/lore_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "265ba5f9dcd1efeb8556b2cf7640341dd400446b254b6f7660afb9824984223d"
-      url "https://github.com/beprajwal/lore/releases/download/v0.5.0/lore_#{version}_linux_amd64.tar.gz"
+      sha256 "dde847cb833aefec36ffcf85358bfe216cfd7a779dc621cb5bedc2b5bf5b52d0"
+      url "https://github.com/beprajwal/lore/releases/download/v0.5.1/lore_#{version}_linux_amd64.tar.gz"
     end
   end
 
