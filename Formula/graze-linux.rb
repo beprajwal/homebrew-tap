@@ -1,11 +1,10 @@
 class GrazeLinux < Formula
   desc "A lightweight, fast and native database client written in Blood"
   homepage "https://github.com/beprajwal/graze"
-  url "https://github.com/beprajwal/graze/releases/download/v0.1.0/graze-0.1.0-linux-x86_64.tar.xz"
-  version "0.1.0"
-  sha256 "6b6677de174a8c119957b67a15a3c747c9929cd8a31ea0e458bdca64c35da143"
+  url "https://github.com/beprajwal/graze/releases/download/v0.1.1/graze-0.1.1-linux-x86_64.tar.xz"
+  version "0.1.1"
+  sha256 "ddb2dc92c7f1e6fcc57a177e00c084ae4c9495d33c77018e158f3f22fffe5c28"
   license :cannot_represent
-  revision 1
 
   depends_on arch: :x86_64
   depends_on :linux
