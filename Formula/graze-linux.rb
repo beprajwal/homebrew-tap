@@ -5,6 +5,7 @@ class GrazeLinux < Formula
   version "0.1.0"
   sha256 "6b6677de174a8c119957b67a15a3c747c9929cd8a31ea0e458bdca64c35da143"
   license :cannot_represent
+  revision 1
 
   depends_on arch: :x86_64
   depends_on :linux
@@ -21,8 +22,8 @@ class GrazeLinux < Formula
     resource("wgpu-native").stage do
       (libexec/".build").install "lib/libwgpu_native.so"
     end
-    bin.write_env_script libexec/"graze",
-                         LD_LIBRARY_PATH: "#{Formula["libpq"].opt_lib}:#{Formula["sqlite"].opt_lib}"
+    (bin/"graze").write_env_script libexec/"graze",
+                         LD_LIBRARY_PATH: "#{libexec}/.build:#{Formula["libpq"].opt_lib}:#{Formula["sqlite"].opt_lib}"
   end
 
   def caveats
