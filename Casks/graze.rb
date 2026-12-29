@@ -4,7 +4,7 @@ cask "graze" do
 
   url "https://github.com/beprajwal/graze/releases/download/v#{version}/graze-#{version}-macos-arm64.tar.xz"
   name "Graze"
-  desc "A stupidly simple, no-nonsense, vimesque database client written in Blood"
+  desc "A lightweight, fast and native database client written in Blood"
   homepage "https://github.com/beprajwal/graze"
 
   depends_on arch: :arm64

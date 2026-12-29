@@ -1,5 +1,5 @@
 class GrazeLinux < Formula
-  desc "A stupidly simple, no-nonsense, vimesque database client written in Blood"
+  desc "A lightweight, fast and native database client written in Blood"
   homepage "https://github.com/beprajwal/graze"
   url "https://github.com/beprajwal/graze/releases/download/v0.1.0/graze-0.1.0-linux-x86_64.tar.xz"
   version "0.1.0"

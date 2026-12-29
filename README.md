@@ -5,7 +5,7 @@ files (standalone binaries, `install.sh`) are published here by the editz releas
 
 ## Graze
 
-A stupidly simple, no-nonsense, vimesque database client written in Blood.
+A lightweight, fast and native database client written in Blood. Stupidly simple, no-nonsense and vimesque.
 
 ```sh
 # macOS 15+, Apple Silicon
@@ -15,6 +15,8 @@ brew install beprajwal/tap/graze-linux
 ```
 
 Run `graze` to open the native window or `graze help` for CLI commands. [Release archives and checksums](https://github.com/beprajwal/graze/releases).
+
+The [Graze updater](https://github.com/beprajwal/homebrew-tap/actions/workflows/update-graze.yml) runs hourly. It checks both archives against GitHub and the release checksums before updating either installer. To run it immediately, use `gh workflow run update-graze.yml -R beprajwal/homebrew-tap`.
 
 ## Lore
 
