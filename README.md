@@ -1,8 +1,20 @@
 # homebrew-tap
 
-Homebrew tap for [editz](https://github.com/beprajwal/editz) and [Lore](https://github.com/beprajwal/lore). The editz source repository is private; its release
-files (standalone binaries, `install.sh`) are published here by the editz release workflow. Everything in this repo
-is generated.
+Homebrew tap for [Graze](https://github.com/beprajwal/graze), [editz](https://github.com/beprajwal/editz) and [Lore](https://github.com/beprajwal/lore). The editz source repository is private; its release
+files (standalone binaries, `install.sh`) are published here by the editz release workflow. Graze releases are published in the Graze repository.
+
+## Graze
+
+A stupidly simple, no-nonsense, vimesque database client written in Blood.
+
+```sh
+# macOS 15+, Apple Silicon
+brew install --cask beprajwal/tap/graze
+# Linux x86-64
+brew install beprajwal/tap/graze-linux
+```
+
+Run `graze` to open the native window or `graze help` for CLI commands. [Release archives and checksums](https://github.com/beprajwal/graze/releases).
 
 ## Lore
 
