@@ -1,6 +1,6 @@
 cask "graze" do
-  version "0.1.1"
-  sha256 "ce1e189b99a64d1e24c45e4f89c0b4c8d7f408ca2b4ebd773d4bf6660b40943f"
+  version "0.1.2"
+  sha256 "40023611929e2c83372766850b20678ead76b9c8ae80284e2900abfac4bd04ec"
 
   url "https://github.com/beprajwal/graze/releases/download/v#{version}/graze-#{version}-macos-arm64.tar.xz"
   name "Graze"
